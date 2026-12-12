@@ -36,10 +36,10 @@
   <li><a href="https://github.com/phatngth-dev/task-tracker-cli">task-tracker-cli</a>: .NET 11 task tracker with unit, CLI and integration tests</li>
   <li><a href="https://github.com/phatngth-dev/expense-tracker-cli">expense-tracker-cli</a>: .NET 11 expense tracker (System.CommandLine + ErrorOr, JSON store)</li>
   <li><a href="https://github.com/phatngth-dev/github-activity-cli">github-activity-cli</a>: recent public GitHub activity from the terminal</li>
+  <li><a href="https://github.com/phatngth-dev/CTU-Thesis-Template">CTU-Thesis-Template</a> (11 stars): modern Typst thesis template plus <code>ctu-thesis</code> CLI to init, build and check projects; compliant with CTU 2025-2026 guidelines, with a full documentation site. Transferred here from ngtphat-towa</li>
 </ul>
-<p><strong>Thesis tooling for CTU students (qingfa-dev + ngtphat-towa)</strong></p>
+<p><strong>Thesis CLI for CTU students (qingfa-dev)</strong></p>
 <ul>
-  <li><a href="https://github.com/ngtphat-towa/CTU-Thesis-Template">CTU-Thesis-Template</a> (ngtphat-towa, 11 stars): modern Typst thesis template plus <code>ctu-thesis</code> CLI to init, build and check projects; compliant with CTU 2025-2026 guidelines, with a full documentation site</li>
   <li><a href="https://github.com/qingfa-dev/ctu-thesis-cli">ctu-thesis-cli</a> (qingfa-dev, MIT): cross-platform Bash CLI to scaffold, build, validate and manage Typst thesis projects under Decision 4125/QD-DHCT; bilingual English/Vietnamese</li>
 </ul>
 <p><strong>Developer tooling and work (qingfa-dev)</strong></p>

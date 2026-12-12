@@ -25,7 +25,7 @@
 
 <h2>🧰 Featured Work</h2>
 <ul>
-  <li><a href="https://github.com/phatngth-dev/net-expense-tracker-cli">net-expense-tracker-cli</a>: .NET expense tracker: categories, monthly budgets, summaries, CSV/JSON/text export</li>
+  <li><a href="https://github.com/phatngth-dev/net-expense-tracker-cli">net-expense-tracker-cli</a>: .NET expense tracker; categories, monthly budgets, summaries, CSV/JSON/text export</li>
   <li><a href="https://github.com/phatngth-dev/task-tracker-cli">task-tracker-cli</a>: .NET 11 task tracker with unit, CLI and integration tests</li>
   <li><a href="https://github.com/phatngth-dev/expense-tracker-cli">expense-tracker-cli</a>: .NET 11 expense tracker (System.CommandLine + ErrorOr, JSON store)</li>
   <li><a href="https://github.com/phatngth-dev/github-activity-cli">github-activity-cli</a>: recent public GitHub activity from the terminal</li>

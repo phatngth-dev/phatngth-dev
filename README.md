@@ -1,21 +1,42 @@
-### Hello there 👋
+<h1>阮青發</h1>
+<p>Software developer in Can Tho, Vietnam — building small, practical CLI tools in .NET and Go. Maintainer of CTU-Thesis-Template for Can Tho University students.</p>
 
-#### A software developer in Can Tho, Vietnam, building small CLI tools by night 🛠️
+<h2>🚀 Languages and Tools I Use</h2>
+<p><a target="_blank" href="https://www.postman.com" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="42" height="42" /></a>
+<a target="_blank" href="https://www.figma.com" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="42" height="42" /></a>
+<a target="_blank" href="https://www.linux.org" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="42" height="42" /></a>
+<a target="_blank" href="https://git-scm.com" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="42" height="42" /></a>
+<a target="_blank" href="https://www.docker.com" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="42" height="42" /></a>
+<a target="_blank" href="https://www.gnu.org/software/bash" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="42" height="42" /></a>
+<a target="_blank" href="https://dotnet.microsoft.com" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="42" height="42" /></a>
+<a target="_blank" href="https://www.mongodb.com" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="42" height="42" /></a>
+<a target="_blank" href="https://www.postgresql.org" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="42" height="42" /></a>
+<a target="_blank" href="https://redis.io" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="42" height="42" /></a>
+<a target="_blank" href="https://www.mysql.com" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="42" height="42" /></a>
+<a target="_blank" href="https://www.sqlite.org" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="42" height="42" /></a>
+<a target="_blank" href="https://flutter.dev" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="42" height="42" /></a>
+<a target="_blank" href="https://www.rabbitmq.com" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="rabbitMQ" width="42" height="42" /></a>
+<a target="_blank" href="https://nodejs.org" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="42" height="42" /></a>
+<a target="_blank" href="https://vuejs.org" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="42" height="42" /></a>
+<a target="_blank" href="https://getbootstrap.com" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="42" height="42" /></a>
+<a target="_blank" href="https://go.dev" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="42" height="42" /></a>
+<a target="_blank" href="https://learn.microsoft.com/en-us/dotnet/csharp" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="42" height="42" /></a>
+<a target="_blank" href="https://www.python.org" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="42" height="42" /></a></p>
 
-- ⚙️ I use daily: `C#`, `.NET 11`, `Go`, `Bash`, `Git`, `Linux`
-- 🧰 I build cross-platform command-line tools — expenses, tasks, GitHub activity — with tested, local-first storage
-- 🎓 Maintainer of [CTU-Thesis-Template](https://github.com/ngtphat-towa/CTU-Thesis-Template), a Typst thesis template for Can Tho University students
-- 💬 `ping` me about **.NET CLI**, **System.CommandLine**, **ErrorOr**, **Go CLI tools**
+<h2>🧰 Featured Work</h2>
+<ul>
+  <li><a href="https://github.com/phatngth-dev/net-expense-tracker-cli">net-expense-tracker-cli</a> — .NET expense tracker: categories, monthly budgets, summaries, CSV/JSON/text export</li>
+  <li><a href="https://github.com/phatngth-dev/task-tracker-cli">task-tracker-cli</a> — .NET 11 task tracker with unit, CLI and integration tests</li>
+  <li><a href="https://github.com/phatngth-dev/expense-tracker-cli">expense-tracker-cli</a> — .NET 11 expense tracker (System.CommandLine + ErrorOr, JSON store)</li>
+  <li><a href="https://github.com/phatngth-dev/github-activity-cli">github-activity-cli</a> — recent public GitHub activity from the terminal</li>
+  <li><a href="https://github.com/ngtphat-towa/CTU-Thesis-Template">CTU-Thesis-Template</a> — Typst thesis template for Can Tho University students (2025–2026 guidelines)</li>
+</ul>
 
-#### Featured work
-
-- [net-expense-tracker-cli](https://github.com/phatngth-dev/net-expense-tracker-cli) — .NET expense tracker: categories, monthly budgets, summaries, CSV/JSON/text export
-- [task-tracker-cli](https://github.com/phatngth-dev/task-tracker-cli) — .NET 11 task tracker with unit, CLI and integration tests
-- [expense-tracker-cli](https://github.com/phatngth-dev/expense-tracker-cli) — .NET 11 expense tracker (System.CommandLine + ErrorOr, JSON store)
-- [github-activity-cli](https://github.com/phatngth-dev/github-activity-cli) — recent public GitHub activity from the terminal
-
-#### Elsewhere
-
-Work account [`qingfa-dev`](https://github.com/qingfa-dev) · personal [`eltowa`](https://github.com/eltowa) · student archive [`ngtphat-towa`](https://github.com/ngtphat-towa)
-
-- 📫 Reach me: phatngth.dev@gmail.com
+<h2>⚡️ Where to find me</h2>
+<p><a target="_blank" href="https://x.com/phat_ngth" style="display: inline-block;"><img src="https://img.shields.io/badge/twitter-x?style=for-the-badge&logo=x&logoColor=white&color=%230f1419" alt="twitter" /></a>
+<a target="_blank" href="https://www.facebook.com/ngtphat.towa/" style="display: inline-block;"><img src="https://img.shields.io/badge/facebook-logo?style=for-the-badge&logo=facebook&logoColor=white&color=%230866ff" alt="facebook" /></a></p>
+<p>📫 Reach me: <a href="mailto:phatngth.dev@gmail.com">phatngth.dev@gmail.com</a></p>
+<p>GitHub accounts: <a href="https://github.com/qingfa-dev">qingfa-dev</a> (work) · <a href="https://github.com/eltowa">eltowa</a> (personal) · <a href="https://github.com/ngtphat-towa">ngtphat-towa</a> (student archive)</p>
+<p><img align="center" src="https://github-readme-stats.vercel.app/api?username=phatngth-dev&amp;show_icons=true&amp;locale=en" alt="phatngth-dev" /></p>
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=phatngth-dev" alt="phatngth-dev" /></p>
+<p><a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=phatngth-dev" alt="phatngth-dev" /></a></p>

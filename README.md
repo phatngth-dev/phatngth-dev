@@ -1,5 +1,11 @@
 <h1>阮青發</h1>
 <p>Software developer in Can Tho, Vietnam: building small, practical CLI tools in .NET and Go. Maintainer of CTU-Thesis-Template for Can Tho University students.</p>
+<p><img src="https://komarev.com/ghpvc/?username=phatngth-dev&amp;label=Profile%20views&amp;color=0e75b6&amp;style=flat" alt="phatngth-dev profile views" /></p>
+
+<h2>💼 Experience</h2>
+<ul>
+  <li><strong>Back End ASP.NET Developer</strong> at <strong>Speranza International</strong> · May 2024 - February 2026</li>
+</ul>
 
 <h2>🚀 Languages and Tools I Use</h2>
 <p><a target="_blank" href="https://www.postman.com" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="42" height="42" /></a>
@@ -37,6 +43,8 @@
 <a target="_blank" href="https://www.facebook.com/ngtphat.towa/" style="display: inline-block;"><img src="https://img.shields.io/badge/facebook-logo?style=for-the-badge&logo=facebook&logoColor=white&color=%230866ff" alt="facebook" /></a></p>
 <p>📫 Reach me: <a href="mailto:phatngth.dev@gmail.com">phatngth.dev@gmail.com</a></p>
 <p>This is my personal GitHub account · also <a href="https://github.com/ngtphat-towa">ngtphat-towa</a> (student archive)</p>
-<p><img align="center" src="https://github-readme-stats.vercel.app/api?username=phatngth-dev&amp;show_icons=true&amp;locale=en" alt="phatngth-dev" /></p>
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=phatngth-dev" alt="phatngth-dev" /></p>
-<p><a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=phatngth-dev" alt="phatngth-dev" /></a></p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=phatngth-dev&amp;show_icons=true&amp;locale=en&amp;hide_rank=true" alt="phatngth-dev GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=phatngth-dev&amp;layout=compact&amp;locale=en" alt="phatngth-dev top languages" />
+</p>
+<p align="center"><img src="https://streak-stats.demolab.com/?user=phatngth-dev" alt="phatngth-dev contribution streak" /></p>

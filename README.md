@@ -36,7 +36,7 @@
 <p><a target="_blank" href="https://x.com/phat_ngth" style="display: inline-block;"><img src="https://img.shields.io/badge/twitter-x?style=for-the-badge&logo=x&logoColor=white&color=%230f1419" alt="twitter" /></a>
 <a target="_blank" href="https://www.facebook.com/ngtphat.towa/" style="display: inline-block;"><img src="https://img.shields.io/badge/facebook-logo?style=for-the-badge&logo=facebook&logoColor=white&color=%230866ff" alt="facebook" /></a></p>
 <p>📫 Reach me: <a href="mailto:phatngth.dev@gmail.com">phatngth.dev@gmail.com</a></p>
-<p>GitHub accounts: <a href="https://github.com/qingfa-dev">qingfa-dev</a> (work) · <a href="https://github.com/eltowa">eltowa</a> (personal) · <a href="https://github.com/ngtphat-towa">ngtphat-towa</a> (student archive)</p>
+<p>This is my personal GitHub account · also <a href="https://github.com/ngtphat-towa">ngtphat-towa</a> (student archive)</p>
 <p><img align="center" src="https://github-readme-stats.vercel.app/api?username=phatngth-dev&amp;show_icons=true&amp;locale=en" alt="phatngth-dev" /></p>
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=phatngth-dev" alt="phatngth-dev" /></p>
 <p><a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=phatngth-dev" alt="phatngth-dev" /></a></p>

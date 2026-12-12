@@ -45,7 +45,7 @@
 <p><strong>Developer tooling and work (qingfa-dev)</strong></p>
 <ul>
   <li><a href="https://github.com/qingfa-dev/devenv">devenv</a>: portable Nix Flakes development environment replicable anywhere; modular zero-overhead profiles for .NET, Python and frontend (core, dotnet, python, frontend, full)</li>
-  <li><a href="https://github.com/qingfa-dev/ReSys.Shop">ReSys.Shop</a> and <a href="https://github.com/qingfa-dev/resysos.shop">resysos.shop</a>: ReSys shop projects built with C# / .NET</li>
+  <li><a href="https://github.com/qingfa-dev/ReSys.Shop">ReSys.Shop</a>: ReSys shop project built with C# / .NET</li>
 </ul>
 <p><strong>Earlier work (ngtphat-towa)</strong></p>
 <ul>

@@ -1,5 +1,5 @@
 <h1>阮青發</h1>
-<p>Software developer in Can Tho, Vietnam — building small, practical CLI tools in .NET and Go. Maintainer of CTU-Thesis-Template for Can Tho University students.</p>
+<p>Software developer in Can Tho, Vietnam: building small, practical CLI tools in .NET and Go. Maintainer of CTU-Thesis-Template for Can Tho University students.</p>
 
 <h2>🚀 Languages and Tools I Use</h2>
 <p><a target="_blank" href="https://www.postman.com" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="42" height="42" /></a>
@@ -25,11 +25,11 @@
 
 <h2>🧰 Featured Work</h2>
 <ul>
-  <li><a href="https://github.com/phatngth-dev/net-expense-tracker-cli">net-expense-tracker-cli</a> — .NET expense tracker: categories, monthly budgets, summaries, CSV/JSON/text export</li>
-  <li><a href="https://github.com/phatngth-dev/task-tracker-cli">task-tracker-cli</a> — .NET 11 task tracker with unit, CLI and integration tests</li>
-  <li><a href="https://github.com/phatngth-dev/expense-tracker-cli">expense-tracker-cli</a> — .NET 11 expense tracker (System.CommandLine + ErrorOr, JSON store)</li>
-  <li><a href="https://github.com/phatngth-dev/github-activity-cli">github-activity-cli</a> — recent public GitHub activity from the terminal</li>
-  <li><a href="https://github.com/ngtphat-towa/CTU-Thesis-Template">CTU-Thesis-Template</a> — Typst thesis template for Can Tho University students (2025–2026 guidelines)</li>
+  <li><a href="https://github.com/phatngth-dev/net-expense-tracker-cli">net-expense-tracker-cli</a>: .NET expense tracker: categories, monthly budgets, summaries, CSV/JSON/text export</li>
+  <li><a href="https://github.com/phatngth-dev/task-tracker-cli">task-tracker-cli</a>: .NET 11 task tracker with unit, CLI and integration tests</li>
+  <li><a href="https://github.com/phatngth-dev/expense-tracker-cli">expense-tracker-cli</a>: .NET 11 expense tracker (System.CommandLine + ErrorOr, JSON store)</li>
+  <li><a href="https://github.com/phatngth-dev/github-activity-cli">github-activity-cli</a>: recent public GitHub activity from the terminal</li>
+  <li><a href="https://github.com/ngtphat-towa/CTU-Thesis-Template">CTU-Thesis-Template</a>: Typst thesis template for Can Tho University students (2025-2026 guidelines)</li>
 </ul>
 
 <h2>⚡️ Where to find me</h2>
